@@ -31,6 +31,8 @@
 <li> Top ten most viewed channel video playlist on video page</li>
 <li> 32 More video choices on Video watch page vs. 6</li>
 <li> Unlimited video choices using "SHOW MORE" button, vs. 6</li>
+<li> OpenSearch browser search to search from address or search bar</li>
+<li> Rss channel feed subscribe link</li>
 <li> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Smarty menu always available</li>
 </ul>
 <br>
