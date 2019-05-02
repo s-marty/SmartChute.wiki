@@ -31,7 +31,8 @@ The page specific navigation menu will follow a similar pattern. Up-scrolling wi
 <p><strong>Hide Carousel</strong> hides the carousel as well as disabling the processor-draining slide cycles.</p>
 <p><strong>Hide Comments</strong> is a popular request by those who do not need to see what other (mostly fake) users are droning about. 
 There is a button on each page to temporally view the comments for that video.</p>
-<p>The <strong>Show Playlist</strong> selection will display a play list of that channels 10 most viewed videos below the video information and above the comments (button.)</p>
+<p>The <strong>Popular Playlist</strong> selection will display a play list of that channels 10 most viewed videos below the video information and above the comments (button.)</p>
+<p>Selecting <strong>All Playlists</strong> will display any playlists created by the owner of the channel. If any, they will be located above the comment section </p>
 <p><strong>Auto Play Video</strong> will play or stop the video when the page first loads. **Some browsers require user interaction on the first video before playing.</p>
 <p><strong>Hide Unsafe Ads</strong> will disable and hide the ad box. These ads are not from bitchute.com, but outside advertisers who can, and do supply links to dangerous pages.</p>
 <p>The four color selection choices select an optional text color when using night (black page) mode. They do nothing in day mode. Left box is <strong>None</strong>, then 
