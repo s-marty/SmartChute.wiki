@@ -23,13 +23,14 @@
 <li> Hide or unhide comments section - make up your own mind  or not</li>
 <li> Scrolls down to video player automatically if header is unfixed</li>
 <li> Autoplay videos or not is now selectable</li>
-<li> Video volume is remembered - No More 100% volume the first play</li>
-<li> Theme night/day is remembered when clicking the sun/moon icon</li>
+<li> Video volume is persisted - No More 100% volume the first play</li>
+<li> Theme night/day is persisted when clicking the sun/moon icon</li>
 <li> Three additional night themes for your tired eyes</li>
-<li> Play Next is remembered when clicking the "PLAYING NEXT" button</li>
-<li> Remembering lasts across browser instantiations too</li>
-<li> Top ten most viewed channel video playlist on video page</li>
+<li> Play Next persists when clicking the "PLAYING NEXT" button</li>
+<li> Persistence lasts across browser instantiations too</li>
+<li> Top ten most viewed channel video playlist on video page option</li>
 <li> 32 More video choices on Video watch page vs. 6</li>
+<li> Channel owner-created playlists displayed on video page option</li>
 <li> Unlimited video choices using "SHOW MORE" button, vs. 6</li>
 <li> OpenSearch browser search to search from address or search bar</li>
 <li> Rss channel feed subscribe link</li>
