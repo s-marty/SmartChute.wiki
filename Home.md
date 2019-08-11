@@ -33,10 +33,13 @@
 <li> Channel owner-created playlists displayed on video page option</li>
 <li> Unlimited video choices using "SHOW MORE" button, vs. 6</li>
 <li> OpenSearch browser search to search from address or search bar</li>
-<li> Rss channel feed subscribe link (Browser extension now needed)</li>
-<li> &nbsp;&nbsp;All browsers have now dropped live bookmarks/rss feeds</li>
-<li> &nbsp;&nbsp;The rss url format is:</li>
-<li> &nbsp;&nbsp;https://www.bitchute.com/feeds/rss/channel/[CHANNEL_NAME]/</li>
+<li> Rss channel feed subscribe link (Browser extension now needed)
+    <ul>
+      <li> &nbsp;&nbsp;All browsers have now dropped live bookmarks/rss feeds</li>
+      <li> &nbsp;&nbsp;The rss url format is:</li>
+      <li> &nbsp;&nbsp;https://www.bitchute.com/feeds/rss/channel/[CHANNEL_NAME]/</li>
+    </ul>
+</li>
 <li> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Smarty menu always available</li>
 </ul>
 <br>
