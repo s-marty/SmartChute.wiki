@@ -15,6 +15,8 @@
 <li> Floating mini video player is visible when scrolling</li>
 <li> Floating mini video player position is draggable</li>
 <li> Floating mini video player size is mouse resizeable</li>
+<li> Download your favorite videos and posters.</li>
+<li> Up to 25 playlist choices in sidebar when viewing playlists.</li>
 <li> Blacklist annoying channels with one click if enabled</li>
 <li> De-blacklist channels with two clicks using Smarty menu</li>
 <li> Unfix top header to show only while up-scrolling</li>
