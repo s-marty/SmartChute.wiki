@@ -4,11 +4,11 @@
 <br>
 <h2>Installation</h2>
 <p>You will first need a userscript manager like:</p>
-<img alt="Greasemonkey-4.7+" src="https://img.shields.io/badge/Greasemonkey-4.7+-orange?style=plastic&logoWidth=16&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAALHRFWHRDcmVhdGlvbiBUaW1lAFN1biAzMCBNYXIgMjAwOCAxNzoyMjo0NyAtMDUwMNSe+EoAAAAHdElNRQfYBAYRMSwLM2/oAAAACXBIWXMAAAsTAAALEwEAmpwYAAAABGdBTUEAALGPC/xhBQAAAtBJREFUeNpdU11IU3EU/93tTje1vJujzS1xZVNnhdeMStG8ha/VDYKUICYk9RLYW1FBIERv0atFTSgqCllPvRiaDyp9qFPLsTQ12nB96Fzuy3117nVL24HD/3DO+f3u/57z+zNWqxWJRAKpVEr2ZDIpe9Yu2fy1dAhzyxCW1sBPhQy7sjW/3w82GAwi1whUTkcXufgrDMvsMhBLyKVbub0swzD/JS5WL93NgCEBvRn+YjVg1UHQ/PDbIwnw7qhxVSbIAY/TwXMlWrgXV8AqgAodwKk36vMBCAQWsmDJmJtHcQoM7NI9bHV7RdHeBnVBISZGPsL56AnEjnPgG+oRDYfgdDzDzPgnZ1pCpuHoHsIrNqXSOHbX2LhvU2OQwYXbAEUe+OYWcDtMsFRZqTlJeZbq7XBP3BDL9x/A188zAhDRskarjdOXlkIRq6CmIgLnw/H+HbDOwt4iwDH6Vp6gvemwTG6prICO+sNxcHgzBgVUGoRWAzCWmemHVESgQu/IPK70vACUGvQOeyjuo1qeXJP64rEoJJxkikmXe0EKOD1Ni6GpMSwGXw8isBgggoLNWKGkmpL6SmRgFqc0qCIBZeineLazHWyeRv6KRVcKsakJfE0lLJweYmM9+KoymkUceoMWz3sew/P9Txet2cUe2gknp9VArVHj3sN+HG+shf1EszwLJCOwn6Q4uY7paQ8Ghidx+XwjVKkoXGFTL+Db0EHg9wqtKQyxdR+6b/ch4V2BdXsR9LTbVdrZbDAEhZnDteun5XVuNcZkMqGz0jfANxwUxI62zLAkl7gV8sKRJh2n4uQx0sZT0siHwfse0zGfz/dPiV2UdNJNLEdam1FdR+8nLZWYDEES7nEXRvuHsOCZW8hKXb6B2WyWgwtWb7F/DVdJtmfyWezJfTQkhdlAFC8NRbjz4ItZlrLX690kyBolLXQYydVb0rR4LFHvQk4v/gIj/RRmaCXZ1wAAAABJRU5ErkJggg==" style="height:30px;">
+<img alt="Greasemonkey-4.7+" src="https://raw.githubusercontent.com/s-marty/SmartChute/master/icons/gm4.7.svg?sanitize=true" style="height:30px;">
 <br>
-<img alt="Tampermonkey-4.10+" src="https://img.shields.io/badge/Tampermonkey-4.10+-orange?style=plastic&logoWidth=16&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABmJLR0QA/wD/AP+gvaeTAAAACXBIWXMAAA3XAAAN1wFCKJt4AAAAB3RJTUUH5AELAi8Z3pMZRgAAAXJJREFUOMutk01uE0EQhV8bjKVZ5wg9Oy7gA4SIa4y8mTmF5Q30bOx9FpF8CtgksAAhDuEW1kBGirDFCJy4rehjke4oEVGUACXVpn5ed1W9ZwAZYwQMJb2UdCnJ6G5D0hNJb40xH4AYhUPn3ErSWSy6z8+ccyvgMDUPYzOP8QgyFDB54Mt//ASY9OLMe3q87Um67N2zsIeY6ekf7f8CWGu/TadTlWW5kXRxI3VRVdVmNpspz/Ovt5kBY0kURdEA8xDCAHjRtu2ppHNJ523bngL72+32GXA0Go2aq1bGCSAAJxEw+X5VVb/KsvwJHKR4rDmOPeOn8aY/JH2SlGitEML7PM8zQLvd7l2/35cx1wf7LOm5JBKR1t77Zdd1gxujza21jbW2AeYp3nXdwHu/lLQGJtdUzrJss1gsvgCvgZOiKJrEurifY+CV936ZZdmmrutVFOCVmOq6XklaR1qHO6gbYm7tnPuexGT+Us5vjDEfAf0GJH4tKXpMQIMAAAAASUVORK5CYII=" style="height:30px;">
+<img alt="Tampermonkey-4.10+" src="https://raw.githubusercontent.com/s-marty/SmartChute/master/icons/tm4.10.svg?sanitize=true" style="height:30px;">
 <br>
-<img alt="Violentmonkey-2.12+" src="https://img.shields.io/badge/Violentmonkey-2.12+-orange?style=plastic&logoWidth=16&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABmJLR0QA/wD/AP+gvaeTAAAACXBIWXMAABuvAAAbrwFeGpEcAAAAB3RJTUUH5AELAi4TJ13BGQAAAvNJREFUOMt9k11ok3cUh5//+6ZN0vQzTdo06ZtGrW01TdcV2wu1jqooY8iGiqIIOqYguLF5JTL0djfDMRgMxibsagwHY+DWSDecWFvbVVytaZtWSTFJP8yS1STN15s38cIyqtSdm3M4/M4PzuE58P9xcjV7XifQrdc0l5Wc73ZW1bjMhlN/BeOFhgr9t79ORqqAzKtaaT2DWEq9cazLdimR1ezdSuX3J3vspcDe9bTymlrR66QdW+vLd7/nsfY3VpbQbCmTlGq9SGRUNtWajkuSyMmCRrVQrFO1YgBAAMhCdH5+yH2/2W4hFF6gq7sHZ/NmnsViFIsFTOUVLEejDA8NYq+zEF/J8OnP40fmYulrEsDRTuulA2/vQ81rtLS14WrdQuTRY2qsVqz1DSSiUWrtdrbv7CWZTNLbt4e+jZUf/beCJMumitTiu1o2jaerm/iUn61XfmDO7SSjk3Fe/JJFk44Sh42Af5rZGT+/TUe/mI9nR3QA4+H4L5m8jfISGYSgtrODqY9lHG2tyEIm8Mkxalpa8E/8Tb1DYT4cYiwY/3PtEXe93+M4oWoF1FyOxiYXsrmWy1f7uT78kCMH+hCShNLUhN25gVIZ7k4Gxp4m1furHAhJ0/K8tf8dzJY68nmVyjID+7a1YjLqMZbKeEdn8CX0nOtV0BuMiOILBFYNig+jqTz1tgau3bzHG646tIKGEIJshYMro0kuXv4O0w0vsjpOJBJhYnHFt5bE4PRScjEcemLb0e6iP2rmg7MfEh8eYs/uPgxeLwKITI+S36Cnf/hBERh6CaT5hBpymzKH3Z4OWowrDNweYUWU4Wl3EwrPM3Z3kG2GJWYf3OOrgckLT5O5lw0S2bxvOZXbYskutdscCm8q1bDgY+gPLzH/CHsVmeCMj89+vHXnztyz0+uhTCCW/ikYS+myS4Fd6X/CaNkUpakI+nSU328N8vXAxDcDs/8eXDsjXvOlVdtd1Wc2WYwdQggpuJyZujkbuwosvCp8Dp8xItmfKk8nAAAAAElFTkSuQmCC" style="height:30px">
+<img alt="Violentmonkey-2.12+" src="https://raw.githubusercontent.com/s-marty/SmartChute/master/icons/vm2.12.svg?sanitize=true" style="height:30px">
 <br>
 
 
@@ -16,8 +16,11 @@
 <p>Then simply click the <a href="https://github.com/s-marty/SmartChute/raw/master/src/smartChute.user.js">download link</a> and the manager will ask if you approve the installation.</p>
 <p>Please note: This script is only maintained for the following browsers...</p>
 <ul>
-<li> Gecko based browsers like Firefox v57 or greater</li>
-<li> Webkit or Blink based browsers like Chrome v62 or greater</li>
+<li> <img alt="Firefox-60+" src="https://raw.githubusercontent.com/s-marty/SmartChute/master/icons/ff60.svg?sanitize=true" style="height:30px;"></li>
+<li> <img alt="Chrome-70+" src="https://raw.githubusercontent.com/s-marty/SmartChute/master/icons/ch70.svg?sanitize=true" style="height:30px;"></li>
+<li> <img alt="Opera-58+" src="https://raw.githubusercontent.com/s-marty/SmartChute/master/icons/op58.svg?sanitize=true" style="height:30px;"></li>
+<li> <img alt="Vivaldi-2.2+" src="https://raw.githubusercontent.com/s-marty/SmartChute/master/icons/vi2.2.svg?sanitize=true" style="height:30px;"></li>
+<li> <img alt="Brave-1.0.1+" src="https://raw.githubusercontent.com/s-marty/SmartChute/master/icons/br1.svg?sanitize=true" style="height:30px;"></li>
 </ul>
 <br>
 <h2>Usage</h2>
