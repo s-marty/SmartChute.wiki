@@ -47,18 +47,55 @@ There is a button on each page to temporally view the comments for that video.</
 <p>The bottom menu section contains a scrollable list of blocked, annoying, fake, ridiculous, propagandistic, repetitive, lunatic, or just plain undesired channels that do not need to be seen. Clicking on the channel name will remove it from the list.</p>
 <br>
 
-<img alt="Download Icon" src="https://raw.githubusercontent.com/s-marty/SmartChute/master/images/downloadLink.png" style="width:371px;height:238px;margin-left:110px">
-<p><strong>Download Icon</strong></p>
+<img alt="Additional Features Menu" src="https://raw.githubusercontent.com/s-marty/SmartChute/master/images/auxMenu.png" style="width:321px;height:321px;margin-left:110px">
+<p><strong>Additional Features Menu</strong></p>
+<p>Previously undocumented and script-editable options are now easily available by double-clicking the Smarty button.</p>
+<br>
+
+<img alt="Download, Screenshot Icons" src="https://raw.githubusercontent.com/s-marty/SmartChute/master/images/actionLinks.png" style="width:500px;height:160px;margin-left:110px">
+<p><strong>Download, Screenshot Icons</strong></p>
 <br>
 
 <img alt="Download Modal" src="https://raw.githubusercontent.com/s-marty/SmartChute/master/images/downloadModal.png" style="width:480px;height:420px;margin-left:110px">
 <p><strong>Download Modal</strong></p>
 <br>
 
+<img alt="Save and Edit Screenshot Widget" src="https://raw.githubusercontent.com/s-marty/SmartChute/master/images/editor1.png" style="width:600px;height:538px;margin-left:373px">
+<p><strong>Save and Edit Screenshot Widget</strong></p>
+<p>Download the screenshot as-is, or transform the PNG image to suit. The sissors button will take you to the widget below.</p>
+<br>
+
+<img alt="Crop and Resize Screenshot Widget" src="https://raw.githubusercontent.com/s-marty/SmartChute/master/images/editor2.png" style="width:600px;height:373px;margin-left:110px">
+<p><strong>Crop and Resize Screenshot Widget</strong></p>
+<p>This is a basic image editor and therefore allows for one resize and one crop, or one resized crop procedure only.
+Drag the side tabs to their desired location. The corner tabs will drag proportionately.
+There is no undo or redo options.</p>
+<br>
+
 <img alt="Playlist Container" src="https://raw.githubusercontent.com/s-marty/SmartChute/master/images/playlist.png" style="width:426px;height:538px;margin-left:110px">
 <p><strong>Playlist Container</strong></p>
 <br>
 
+<img alt="Seekbar Preview" src="https://raw.githubusercontent.com/s-marty/SmartChute/master/images/seekbarPreview.png" style="width:600px;height:278px;margin-left:110px">
+<p><strong>Seekbar Preview</strong></p>
+<p>Runnimg the mouse pointer over the seekbar will popup a video frame capture near to that position as with some other video players.
+This feature will naturally slow down your browser to some degree. Therefore you may wish to disable it via the Additional Features Menu if you are using an older browser or are on a slow internet network connection.
+The additional download bandwidth is approximately 8 mB for a 640x360 video of any length.
+The tiny images are loaded asynchronously in the background from left to right, and remain blank until that point is reached.
+Please note that canvas blocking software or addons will cripple this feature.</p>
+<br>
+
+<img alt="Volume Indicator" src="https://raw.githubusercontent.com/s-marty/SmartChute/master/images/vol.png" style="width:210px;height:515px;margin-left:110px">
+<p><strong>Volume Indicator</strong></p>
+<p>Pressing the up or down keyboard keys while the normal volume slider is hidden will display a thermometer style display at the right side of the video.
+Will work for full screen and mini player too!</p>
+<br>
+
+<img alt="Video Error Indicator" src="https://raw.githubusercontent.com/s-marty/SmartChute/master/images/videoError.png" style="width:809px;height:89px;margin-left:110px">
+<p><strong>Video Error Indicator</strong></p>
+<p>Ever have a video that just won't play? 
+Video errors now will change the buffering seek bar to yellow and provide the error -if available- in a titled popup under the mouse pointer.</p>
+<br>
 
 <img alt="Blacklist Icon" src="https://raw.githubusercontent.com/s-marty/SmartChute/master/images/blacklistButton.png" style="width:354px;height:231px;margin-left:110px">
 <p><strong>Blacklist Button Icon</strong></p>
