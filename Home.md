@@ -19,11 +19,18 @@
 <li> Up to 25 playlist choices in sidebar when viewing playlists.</li>
 <li> Blacklist annoying channels with one click if enabled</li>
 <li> De-blacklist channels with two clicks using Smarty menu</li>
+<li> Double-click the Smarty menu button for additional menu options.</li>
 <li> Unfix top header to show only while up-scrolling</li>
 <li> Hide the upper channel carousel using Smarty menu</li>
 <li> Hide unsafe ads to avoid viruses or other malware</li>
 <li> Hide or unhide comments section - make up your own mind  or not</li>
 <li> Scrolls down to video player automatically if header is unfixed</li>
+<li> Seek by single frame using <> (,.) keys while video is paused.</li>
+<li> Mouse-over the progress bar for frame preview. (not for slow conn.)<br>
+ &nbsp;&nbsp;Requires ~8mB additional bandwidth for a 640x360 video.</li>
+<li> Volume indicator visible when using ↑↓ keys.</li>
+<li> Full screen forward/back navigation, autoplay or not.</li>
+<li> Take and edit a downloadable screenshot of the current video frame.</li>
 <li> Autoplay videos or not is now selectable</li>
 <li> Video volume is persisted - No More 100% volume the first play</li>
 <li> Theme night/day is persisted when clicking the sun/moon icon</li>
